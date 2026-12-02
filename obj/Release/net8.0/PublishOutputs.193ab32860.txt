@@ -1,0 +1,5 @@
+/workspaces/zadanie-6b-docker/bin/Release/net8.0/publish/BackendApi
+/workspaces/zadanie-6b-docker/bin/Release/net8.0/publish/BackendApi.dll
+/workspaces/zadanie-6b-docker/bin/Release/net8.0/publish/BackendApi.deps.json
+/workspaces/zadanie-6b-docker/bin/Release/net8.0/publish/BackendApi.runtimeconfig.json
+/workspaces/zadanie-6b-docker/bin/Release/net8.0/publish/BackendApi.pdb
